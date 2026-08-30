@@ -1,0 +1,8 @@
+# Conductor: a run writes the question it needs answered to
+# .fsdev/ask/<attempt>.md inside this checkout. Git has to ignore the whole
+# directory, because nothing can stop a coding agent's `git add -A` from
+# staging a path git does not already ignore — the question would be committed
+# to the branch and land in the pull request. The directory rather than a
+# filename: a rule naming one attempt's marker leaves the next attempt's
+# unprotected.
+**/.fsdev/
